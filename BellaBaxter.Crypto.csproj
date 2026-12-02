@@ -16,6 +16,11 @@
     <PackageProjectUrl>https://github.com/cosmic-chimps/bella-crypto</PackageProjectUrl>
     <RepositoryUrl>https://github.com/cosmic-chimps/bella-crypto</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageIcon>icon.png</PackageIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="icon.png" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
 
 </Project>
